@@ -1,0 +1,209 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &6201235523085324008
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 4696934885156342540}
+  - component: {fileID: 3311276488489693364}
+  - component: {fileID: 1618424068290076660}
+  - component: {fileID: 794318222808166323}
+  - component: {fileID: 3293428930935576212}
+  - component: {fileID: 8478145914120446459}
+  - component: {fileID: 2614521710485113807}
+  - component: {fileID: 395172560170126836}
+  m_Layer: 0
+  m_Name: PS_Magnum_LowPoly
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &4696934885156342540
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6201235523085324008}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0.46767068, y: 0.06000002, z: 0.055339303}
+  m_LocalScale: {x: 0.26, y: 0.042, z: 0.03}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &3311276488489693364
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6201235523085324008}
+  m_Mesh: {fileID: -8962221664112910001, guid: b175ed4918f46b144b6ae3caf969aeae, type: 3}
+--- !u!23 &1618424068290076660
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6201235523085324008}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: -2012340793478223765, guid: b175ed4918f46b144b6ae3caf969aeae, type: 3}
+  - {fileID: 4786917674008541427, guid: b175ed4918f46b144b6ae3caf969aeae, type: 3}
+  - {fileID: 3445933832085004937, guid: b175ed4918f46b144b6ae3caf969aeae, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &794318222808166323
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6201235523085324008}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.23076974, y: 7.8696804, z: 15.189441}
+  m_Center: {x: -0.0016475915, y: -1.4705545, z: -0.8999543}
+--- !u!54 &3293428930935576212
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6201235523085324008}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!114 &8478145914120446459
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6201235523085324008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bb9843f1bfb3c0478773e281f0a24b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  permitirAutomatico: 1
+  permitirMecanico: 1
+  permitirRafagas: 0
+  modoActual: 1
+  balasPorRafaga: 3
+  intervaloRafaga: 0.1
+--- !u!114 &2614521710485113807
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6201235523085324008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e6366f26e33d0488305701dca4a376, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nombreArma: Magnum
+  "da\xF1o": 20
+  alcance: 100
+  cadencia: 0.5
+  capacidadCargador: 7
+  municionActual: 7
+  municionReserva: 90
+  cargadoresReserva: 5
+  recargaAutomatica: 1
+  camaraDisparo: {fileID: 0}
+  capasImpacto:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  distanciaRetroceso: 1.2
+  velocidadRetroceso: 25
+  velocidadRecuperacion: 10
+  sonidoDisparo: {fileID: 8300000, guid: 2c1a6eb712b91494798c008789a399b8, type: 3}
+  sonidoRecarga: {fileID: 8300000, guid: 22b00fca804dc0d468af9ec441c3f143, type: 3}
+  volumenDisparo: 1
+  volumenRecarga: 1
+  repetirSonidoRecarga: 0
+  tiempoRecarga: 1.2
+  desplazamientoRecarga: 0.15
+  rotacionRecarga: {x: 25, y: 0, z: 15}
+  velocidadAnimacionRecarga: 8
+  primeraPersonaActiva: 1
+--- !u!114 &395172560170126836
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6201235523085324008}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4d1e2e051202064db684541023a5d18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  numeroSlot: 2

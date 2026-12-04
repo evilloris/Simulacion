@@ -1,0 +1,232 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &9021714242005194457
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3974228629285212676}
+  - component: {fileID: 2982451296648379340}
+  - component: {fileID: 2113316850458396774}
+  - component: {fileID: 4531276667871852372}
+  - component: {fileID: 1945245031757739405}
+  - component: {fileID: 7164526476091946800}
+  - component: {fileID: 753265867907633294}
+  - component: {fileID: 5907459247918649627}
+  - component: {fileID: 2777697604012942078}
+  m_Layer: 0
+  m_Name: SG_Tactical_Folding_LowPoly
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3974228629285212676
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021714242005194457}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.28450167, y: 0.07142855, z: -0.254}
+  m_LocalScale: {x: 0.26, y: 0.07, z: 0.045}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!33 &2982451296648379340
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021714242005194457}
+  m_Mesh: {fileID: -2038055883492556098, guid: b175ed4918f46b144b6ae3caf969aeae, type: 3}
+--- !u!23 &2113316850458396774
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021714242005194457}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 3445933832085004937, guid: b175ed4918f46b144b6ae3caf969aeae, type: 3}
+  - {fileID: 4786917674008541427, guid: b175ed4918f46b144b6ae3caf969aeae, type: 3}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!65 &4531276667871852372
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021714242005194457}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.32307696, y: 4.4913697, z: 33.6}
+  m_Center: {x: -0.00000013411044, y: -1.0563995, z: 2.565177}
+--- !u!54 &1945245031757739405
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021714242005194457}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!114 &7164526476091946800
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021714242005194457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bb9843f1bfb3c0478773e281f0a24b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  permitirAutomatico: 1
+  permitirMecanico: 0
+  permitirRafagas: 0
+  modoActual: 0
+  balasPorRafaga: 3
+  intervaloRafaga: 0.1
+--- !u!114 &753265867907633294
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021714242005194457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5a77ece822543b43b05e1c2c1ee607e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nombreArma: Spas
+  "da\xF1o": 12
+  alcance: 100
+  cadencia: 0.25
+  capacidadCargador: 12
+  municionActual: 12
+  municionReserva: 90
+  cargadoresReserva: 5
+  recargaAutomatica: 1
+  camaraDisparo: {fileID: 0}
+  capasImpacto:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  perdigones: 8
+  dispersion: 0.055
+  mostrarRayos: 0
+  duracionRayos: 10
+  colorRayos: {r: 1, g: 0.027940392, b: 0, a: 1}
+  distanciaRetroceso: 0.18
+  velocidadRetroceso: 30
+  velocidadRecuperacion: 8
+  sonidoDisparo: {fileID: 8300000, guid: 665a47b9e63c84a45bc093b3a8260e17, type: 3}
+  sonidoRecarga: {fileID: 8300000, guid: cce946cda61e2ba469b77c92b03b82a6, type: 3}
+  sonidoFinalRecarga: {fileID: 8300000, guid: 94b7b112f8598cc4fb33f9c21cdda352, type: 3}
+  volumenDisparo: 1
+  volumenRecarga: 1
+  volumenFinalRecarga: 1
+  tiempoPorCartucho: 0.4
+  animarSoloPrimeraPersona: 1
+  primeraPersonaActiva: 1
+  desplazamientoRecarga: {x: 0, y: -0.12, z: -0.08}
+  rotacionRecarga: {x: 25, y: 0, z: 15}
+  puntoInsercion: 0.5
+--- !u!114 &5907459247918649627
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021714242005194457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4d1e2e051202064db684541023a5d18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  numeroSlot: 1
+--- !u!114 &2777697604012942078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 9021714242005194457}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e570c9fcb649aa428c7d08db11d691e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  grosor: 2
+  color: {r: 1, g: 1, b: 1, a: 1}
+  segmentos: 64
+  soloPrimeraPersona: 0

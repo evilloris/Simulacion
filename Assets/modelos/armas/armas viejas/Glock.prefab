@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &8429957966021366535
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalScale.x
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalScale.y
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -11.967855
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.89680517
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.31431293
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 90
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      propertyPath: m_Name
+      value: Glock
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7501597465884089777}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7052109624568282591}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3536285573461588792}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2758587980916299700}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+        type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 455811715336632414}
+  m_SourcePrefab: {fileID: 100100000, guid: 92c8f646cd813a84eab47d2d9e1dd17f, type: 3}
+--- !u!1 &8663891913694293590 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 92c8f646cd813a84eab47d2d9e1dd17f,
+    type: 3}
+  m_PrefabInstance: {fileID: 8429957966021366535}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7501597465884089777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8663891913694293590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e6366f26e33d0488305701dca4a376, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nombreArma: Glock19
+  "da\xF1o": 20
+  alcance: 100
+  cadencia: 0.1
+  capacidadCargador: 15
+  municionActual: 15
+  municionReserva: 200
+  cargadoresReserva: 5
+  recargaAutomatica: 1
+  camaraDisparo: {fileID: 0}
+  capasImpacto:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  distanciaRetroceso: 0.08
+  velocidadRetroceso: 25
+  velocidadRecuperacion: 10
+  sonidoDisparo: {fileID: 8300000, guid: 36bf9bc2139e9844ea51978a8777cf4a, type: 3}
+  sonidoRecarga: {fileID: 8300000, guid: 22b00fca804dc0d468af9ec441c3f143, type: 3}
+  volumenDisparo: 1
+  volumenRecarga: 1
+  repetirSonidoRecarga: 0
+  tiempoRecarga: 1.2
+  desplazamientoRecarga: 0.15
+  rotacionRecarga: {x: 25, y: 0, z: 15}
+  velocidadAnimacionRecarga: 8
+  primeraPersonaActiva: 1
+--- !u!114 &7052109624568282591
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8663891913694293590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6bb9843f1bfb3c0478773e281f0a24b5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  permitirAutomatico: 0
+  permitirMecanico: 1
+  permitirRafagas: 0
+  modoActual: 1
+  balasPorRafaga: 3
+  intervaloRafaga: 0.1
+--- !u!54 &3536285573461588792
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8663891913694293590}
+  serializedVersion: 4
+  m_Mass: 1
+  m_Drag: 0
+  m_AngularDrag: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 1
+  m_IsKinematic: 0
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
+--- !u!65 &2758587980916299700
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8663891913694293590}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 0.025884464, y: 0.11982335, z: 0.19600523}
+  m_Center: {x: 0, y: -0.012601331, z: -0.0064045377}
+--- !u!114 &455811715336632414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8663891913694293590}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4d1e2e051202064db684541023a5d18, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  numeroSlot: 2
